@@ -110,6 +110,14 @@ endmodule
 - Scan-mode vectors also drive D with the opposite value of SI to prove that D is ignored when SE = 1.
 - Corrected the Results section (it described a 3-bit LFSR / addition in the original).
 
+## Circuit Diagram and Truth Table
+
+### Circuit Diagram of MUX-based Scan DFF
+<img width="565" height="228" alt="Scan DFF Circuit" src="https://github.com/user-attachments/assets/39eeb711-569a-433a-8eb7-1c726660de3e" />
+
+### Truth Table
+<img width="497" height="178" alt="Truth Table" src="https://github.com/user-attachments/assets/17249ec2-ec6b-46f5-8c66-c79f58327f4e" />
+
 ## Simulation Output
 ```
 VCD info: dumpfile wave.vcd opened for output.
@@ -136,6 +144,12 @@ Time= 80 ns CLK=0 SE=0 D=1 SI=0 Q=1
 ```
 
 ## Simulation Waveform
+
+### Simulated waveform
+![Simulated waveform](images/waveform.png)
+
+*Generated from the simulation data in this repository (`wave.vcd`, Icarus Verilog).*
+
 `wave.vcd` is included in this repository (open with DVE / Verdi / GTKWave).
 
 ## Results
