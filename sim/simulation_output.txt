@@ -1,0 +1,13 @@
+Time=0 CLK=0 SE=0 D=0 SI=1 Q=x
+Time=5000 CLK=1 SE=0 D=0 SI=1 Q=0
+Time=10000 CLK=0 SE=0 D=1 SI=1 Q=0
+Time=15000 CLK=1 SE=0 D=1 SI=1 Q=1
+Time=20000 CLK=0 SE=1 D=1 SI=0 Q=1
+Time=25000 CLK=1 SE=1 D=1 SI=0 Q=0
+Time=30000 CLK=0 SE=1 D=1 SI=1 Q=0
+Time=35000 CLK=1 SE=1 D=1 SI=1 Q=1
+Time=40000 CLK=0 SE=1 D=1 SI=0 Q=1
+Time=45000 CLK=1 SE=1 D=1 SI=0 Q=0
+Time=50000 CLK=0 SE=0 D=0 SI=0 Q=0
+Time=55000 CLK=1 SE=0 D=0 SI=0 Q=0
+$finish called from file "tb_scan_dff.v" at time 60 ns
