@@ -1,6 +1,6 @@
 # Ex No: 10 - Design and Simulation of a Scan D Flip-Flop Using Verilog
 
-**Name:** Sivacharan S  |  **Register No.:** 212225060267  |  **Course:** VLSI Design
+**Name:** Sivacharan S  |  **Register No.:** 212225060267  |  **Course:** 19EC410 - VLSI Design
 
 ## Aim
 To design and simulate a **Scan D Flip-Flop** using **Verilog HDL** and verify its functionality using **Synopsys VCS**.
